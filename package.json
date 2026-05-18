@@ -1,0 +1,16 @@
+{
+  "name": "asean-construction-intelligence-platform",
+  "version": "1.0.0",
+  "description": "Construction Intelligence SaaS Platform for ASEAN",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint"
+  },
+  "devDependencies": {
+    "turbo": "^1.10.0"
+  },
+  "packageManager": "pnpm@8.0.0"
+}
